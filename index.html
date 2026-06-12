@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicatie Meteo</title>
+    <link rel="stylesheet" href="homeworkweatherapp.css">
+    <script src="homeworkweatherapp.js" defer></script>
+</head>
+<body>
+
+    <div class="search-container">
+        <input type="text" id="input_oras" placeholder="Introduceti numele orasului...">
+        <button id="btn_vremea">Afiseaza vremea</button>
+        <button id="btn_prognoza">Afiseaza prognoza</button>
+    </div>
+
+    <div class="weather-box">
+        <h2>Vremea acum</h2>
+        <hr>
+        <div id="date_vremea">
+            <p>Descriere: <span id="vreme_descriere"></span></p>
+            <p>Umiditate: <span id="vreme_umiditate"></span></p>
+            <p>Presiune: <span id="vreme_presiune"></span></p>
+            <p>Temperatura curenta: <span id="vreme_temp"></span></p>
+            <p>Minima zilei: <span id="vreme_min"></span></p>
+            <p>Maxima zilei: <span id="vreme_max"></span></p>
+        </div>
+    </div>
+
+    <div class="weather-box">
+        <h2>Vremea in urmatoarele zile</h2>
+        <hr>
+        <div id="date_prognoza">
+            </div>
+    </div>
+
+</body>
+</html>
